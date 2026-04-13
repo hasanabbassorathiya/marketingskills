@@ -1,0 +1,8 @@
+{
+  "id": "19",
+  "subject": "Build and verify Android example app",
+  "description": "Clean, build, and verify the Android example application to ensure the native library is bundled and the initialization error is resolved.",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}

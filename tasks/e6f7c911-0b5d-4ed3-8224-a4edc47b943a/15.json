@@ -1,0 +1,8 @@
+{
+  "id": "15",
+  "subject": "Verify UI on Android Emulator",
+  "description": "Run the application on the Android emulator to verify that the UI is displaying correctly and the fixes applied.",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

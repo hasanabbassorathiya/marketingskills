@@ -1,0 +1,8 @@
+{
+  "id": "35",
+  "subject": "Fix Community Real-Groups Data Fetching",
+  "description": "Refactor community repository to ensure `squads` data is correctly fetched and mapped in `CommunityState`. Update `lib/features/community/data/community_repository.dart` and `lib/features/community/presentation/providers/community_provider.dart`.",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": "1",
+  "subject": "Setup Elementor MCP Server",
+  "description": "Configure and verify Elementor MCP server connection for Claude Code.",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}

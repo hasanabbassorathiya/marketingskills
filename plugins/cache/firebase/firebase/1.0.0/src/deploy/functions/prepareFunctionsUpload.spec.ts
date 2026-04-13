@@ -1,0 +1,96 @@
+import { expect } from "chai";
+import * as os from "os";
+import * as path from "path";
+import * as fs from "fs";
+import * as projectConfig from "../../functions/projectConfig";
+import * as prepareFunctionsUpload from "./prepareFunctionsUpload";
+
+describe("prepareFunctionsUpload", () => {
+  describe("convertToSortedKeyValueArray", () => {
+    it("should deep sort the resulting array when an input config object is not sorted", () => {
+      const config = {
+        b: "b",
+        a: {
+          b: {
+            c: "c",
+            a: "a",
+          },
+          a: "a",
+        },
+      };
+      const expected = [
+        {
+          key: "a",
+          value: [
+            { key: "a", value: "a" },
+            {
+              key: "b",
+              value: [
+                {
+                  key: "a",
+                  value: "a",
+                },
+                {
+                  key: "c",
+                  value: "c",
+                },
+              ],
+            },
+          ],
+        },
+        { key: "b", value: "b" },
+      ];
+      expect(prepareFunctionsUpload.convertToSortedKeyValueArray(config)).to.deep.equal(expected);
+    });
+    it("should return null when config input is null", () => {
+      expect(prepareFunctionsUpload.convertToSortedKeyValueArray(null)).to.be.equal(null);
+    });
+    it("should return an empty array when config input is an empty object", () => {
+      expect(prepareFunctionsUpload.convertToSortedKeyValueArray({})).to.deep.equal([]);
+    });
+  });
+
+  describe("packageSource hash generation", () => {
+    let tmpDir: string;
+
+    beforeEach(() => {
+      // Create a temporary directory with some mock source files
+      tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "firebase-tools-test-"));
+      fs.writeFileSync(path.join(tmpDir, "index.js"), "console.log('hello world');");
+      fs.writeFileSync(path.join(tmpDir, "package.json"), '{"name":"test"}');
+    });
+
+    afterEach(() => {
+      fs.rmSync(tmpDir, { recursive: true, force: true });
+    });
+
+    it("should generate a short SHA1 hash (<= 81 chars) to prevent the 1024-character ObjectName limit error", async () => {
+      const config = {
+        source: ".",
+        codebase: "default",
+        ignore: ["node_modules"],
+      } as unknown as projectConfig.ValidatedSingle;
+
+      const result = await prepareFunctionsUpload.prepareFunctionsUpload(
+        tmpDir, // projectDir
+        tmpDir, // sourceDir
+        config,
+        [], // additionalSources
+      );
+
+      expect(result).to.not.be.undefined;
+      if (result) {
+        expect(result.hash).to.be.a("string");
+
+        // With Merkle Tree hashing, the result should either be a single 40-char SHA1
+        // or two 40-char SHA1s joined by a period (81 chars max).
+        expect(result.hash.length).to.be.at.most(81);
+
+        // Clean up the archived zip that prepareFunctionsUpload creates
+        if (result.pathToSource) {
+          fs.rmSync(result.pathToSource, { force: true });
+        }
+      }
+    });
+  });
+});

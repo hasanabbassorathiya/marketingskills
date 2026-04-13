@@ -1,0 +1,8 @@
+{
+  "id": "5",
+  "subject": "Delete all old content and rebuild RAZAVI from scratch",
+  "description": "Complete rebuild of razavitrading.com to match Teklito.store design. Delete all page content, clear templates, then build section by section using elementor-mcp.",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

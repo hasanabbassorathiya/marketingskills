@@ -1,0 +1,66 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-04-09T15:38:10.238Z"
+  },
+  "antigravity-awesome-skills": {
+    "source": {
+      "source": "github",
+      "repo": "sickn33/antigravity-awesome-skills"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/antigravity-awesome-skills",
+    "lastUpdated": "2026-03-20T23:13:42.366Z"
+  },
+  "context-mode": {
+    "source": {
+      "source": "github",
+      "repo": "mksglu/context-mode"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/context-mode",
+    "lastUpdated": "2026-03-20T23:16:15.832Z"
+  },
+  "very-good-claude-code-marketplace": {
+    "source": {
+      "source": "github",
+      "repo": "VeryGoodOpenSource/very_good_claude_marketplace"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/very-good-claude-code-marketplace",
+    "lastUpdated": "2026-03-22T16:50:57.071Z"
+  },
+  "claude-wordpress-skills": {
+    "source": {
+      "source": "github",
+      "repo": "elvismdev/claude-wordpress-skills"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/claude-wordpress-skills",
+    "lastUpdated": "2026-03-27T13:22:06.597Z"
+  },
+  "firebase": {
+    "source": {
+      "source": "github",
+      "repo": "firebase/firebase-tools"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/firebase",
+    "lastUpdated": "2026-04-02T14:22:04.570Z"
+  },
+  "everything-claude-code": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/affaan-m/everything-claude-code.git"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/everything-claude-code",
+    "lastUpdated": "2026-04-13T20:55:13.708Z"
+  },
+  "caveman": {
+    "source": {
+      "source": "github",
+      "repo": "JuliusBrussee/caveman"
+    },
+    "installLocation": "/Users/macbookm1pro/.claude/plugins/marketplaces/caveman",
+    "lastUpdated": "2026-04-12T20:19:48.941Z"
+  }
+}

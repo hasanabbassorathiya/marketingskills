@@ -1,0 +1,106 @@
+{
+  "env": {
+    "ENABLE_EXPERIMENTAL_MCP_CLI": "true",
+    "ANTHROPIC_BASE_URL": "http://localhost:8080",
+    "ANTHROPIC_AUTH_TOKEN": "test",
+    "ANTHROPIC_MODEL": "gemini-3.1-flash-lite[1m]",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "gemini-2.5-flash-thinking[1m]",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-6-thinking",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "gemini-3-flash[1m]",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gemini-3.1-pro-high[1m]",
+    "CLAUDE_CODE_ATTRIBUTION_HEADER": "0"
+  },
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Bash(supabase *)",
+      "Bash(sudo *)",
+      "Read",
+      "Edit",
+      "Write",
+      "Read(./supabase/**)",
+      "Read(./.env*)",
+      "Read(~/.supabase/**)",
+      "Read(~/.zshrc)",
+      "mcp__pencil"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "elementor-mcp"
+  ],
+  "enabledPlugins": {
+    "context-mode@context-mode": true,
+    "clangd-lsp@claude-plugins-official": true,
+    "firebase@firebase": true,
+    "everything-claude-code@everything-claude-code": true,
+    "caveman@caveman": true,
+    "playwright@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true,
+    "context7@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "ralph-loop@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "antigravity-awesome-skills": {
+      "source": {
+        "source": "github",
+        "repo": "sickn33/antigravity-awesome-skills"
+      }
+    },
+    "context-mode": {
+      "source": {
+        "source": "github",
+        "repo": "mksglu/context-mode"
+      }
+    },
+    "very-good-claude-code-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "VeryGoodOpenSource/very_good_claude_marketplace"
+      }
+    },
+    "claude-wordpress-skills": {
+      "source": {
+        "source": "github",
+        "repo": "elvismdev/claude-wordpress-skills"
+      }
+    },
+    "firebase": {
+      "source": {
+        "source": "github",
+        "repo": "firebase/firebase-tools"
+      }
+    },
+    "everything-claude-code": {
+      "source": {
+        "source": "git",
+        "repo": "alihusains/claude-skills",
+        "url": "https://github.com/affaan-m/everything-claude-code.git"
+      }
+    },
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    }
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "network": {
+      "allowedDomains": [
+        "*.supabase.com",
+        "api.supabase.com",
+        "supabase.com"
+      ]
+    },
+    "enableWeakerNetworkIsolation": true
+  },
+  "effortLevel": "medium",
+  "plansDirectory": "./plans",
+  "prefersReducedMotion": true,
+  "skipDangerousModePermissionPrompt": true,
+  "terminalProgressBarEnabled": false
+}

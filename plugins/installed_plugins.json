@@ -1,0 +1,155 @@
+{
+  "version": 2,
+  "plugins": {
+    "antigravity-awesome-skills@antigravity-awesome-skills": [
+      {
+        "scope": "project",
+        "projectPath": "/Users/macbookm1pro/Desktop/mindful_path/mindful_path",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/antigravity-awesome-skills/antigravity-awesome-skills/7.7.0",
+        "version": "7.7.0",
+        "installedAt": "2026-03-20T23:13:57.927Z",
+        "lastUpdated": "2026-03-20T23:13:57.927Z",
+        "gitCommitSha": "697275d76c1e1032538ef64292a5cea07acad242"
+      }
+    ],
+    "context-mode@context-mode": [
+      {
+        "scope": "project",
+        "projectPath": "/Users/macbookm1pro/Desktop/mindful_path/mindful_path",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/context-mode/context-mode/1.0.39",
+        "version": "1.0.39",
+        "installedAt": "2026-03-20T23:16:27.785Z",
+        "lastUpdated": "2026-04-13T20:15:40.685Z",
+        "gitCommitSha": "cf1ef2bae40a67ceb765b19b6d589bd7b71fca7f"
+      },
+      {
+        "scope": "project",
+        "projectPath": "/Users/macbookm1pro/Desktop/edge-veda",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/context-mode/context-mode/1.0.39",
+        "version": "1.0.39",
+        "installedAt": "2026-03-30T01:16:39.815Z",
+        "lastUpdated": "2026-04-13T20:15:40.686Z",
+        "gitCommitSha": "cf1ef2bae40a67ceb765b19b6d589bd7b71fca7f"
+      },
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/context-mode/context-mode/1.0.39",
+        "version": "1.0.39",
+        "installedAt": "2026-03-30T01:16:49.488Z",
+        "lastUpdated": "2026-04-13T20:15:40.686Z",
+        "gitCommitSha": "cf1ef2bae40a67ceb765b19b6d589bd7b71fca7f"
+      }
+    ],
+    "claude-wordpress-skills@claude-wordpress-skills": [
+      {
+        "scope": "project",
+        "projectPath": "/Users/macbookm1pro/Downloads/Razavi Store/site",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-wordpress-skills/claude-wordpress-skills/1.3.1",
+        "version": "1.3.1",
+        "installedAt": "2026-03-27T13:22:12.672Z",
+        "lastUpdated": "2026-03-27T13:22:12.672Z",
+        "gitCommitSha": "0ac0bbd5fd7c2a91f45af8ec3f5282537e52b075"
+      }
+    ],
+    "clangd-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-30T09:20:28.111Z",
+        "lastUpdated": "2026-03-30T09:20:28.111Z",
+        "gitCommitSha": "61c0597779bd2d670dcd4fbbf37c66aa19eb2ce6"
+      }
+    ],
+    "firebase@firebase": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/firebase/firebase/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-04-02T14:22:07.552Z",
+        "lastUpdated": "2026-04-02T14:22:07.552Z",
+        "gitCommitSha": "eec101c7549e2952e584a41d1ca2d00793cb3cef"
+      }
+    ],
+    "everything-claude-code@everything-claude-code": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/everything-claude-code/everything-claude-code/1.8.0",
+        "version": "1.8.0",
+        "installedAt": "2026-04-03T18:03:53.479Z",
+        "lastUpdated": "2026-04-03T18:03:53.479Z",
+        "gitCommitSha": "b809b8bc6a711850303007941a5bc63c98dce2a3"
+      }
+    ],
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/caveman/caveman/63e797cd753b",
+        "version": "63e797cd753b",
+        "installedAt": "2026-04-12T20:19:49.189Z",
+        "lastUpdated": "2026-04-12T20:19:49.189Z",
+        "gitCommitSha": "63e797cd753b301374947a5ed975c21775d962b9"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-plugins-official/playwright/98c01d3fbf62",
+        "version": "98c01d3fbf62",
+        "installedAt": "2026-04-12T20:31:57.296Z",
+        "lastUpdated": "2026-04-12T20:31:57.296Z",
+        "gitCommitSha": "98c01d3fbf621892e437fc64a10d38950690e2c6"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-plugins-official/frontend-design/98c01d3fbf62",
+        "version": "98c01d3fbf62",
+        "installedAt": "2026-04-12T20:32:28.931Z",
+        "lastUpdated": "2026-04-12T20:32:28.931Z",
+        "gitCommitSha": "98c01d3fbf621892e437fc64a10d38950690e2c6"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.7",
+        "version": "5.0.7",
+        "installedAt": "2026-04-12T20:32:34.458Z",
+        "lastUpdated": "2026-04-12T20:32:34.458Z",
+        "gitCommitSha": "917e5f53b16b115b70a3a355ed5f4993b9f8b73d"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-plugins-official/context7/98c01d3fbf62",
+        "version": "98c01d3fbf62",
+        "installedAt": "2026-04-12T20:32:40.259Z",
+        "lastUpdated": "2026-04-12T20:32:40.259Z",
+        "gitCommitSha": "98c01d3fbf621892e437fc64a10d38950690e2c6"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-plugins-official/code-review/98c01d3fbf62",
+        "version": "98c01d3fbf62",
+        "installedAt": "2026-04-12T20:32:44.529Z",
+        "lastUpdated": "2026-04-12T20:32:44.529Z",
+        "gitCommitSha": "98c01d3fbf621892e437fc64a10d38950690e2c6"
+      }
+    ],
+    "ralph-loop@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/macbookm1pro/.claude/plugins/cache/claude-plugins-official/ralph-loop/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-04-13T20:46:19.624Z",
+        "lastUpdated": "2026-04-13T20:46:19.624Z",
+        "gitCommitSha": "98c01d3fbf621892e437fc64a10d38950690e2c6"
+      }
+    ]
+  }
+}

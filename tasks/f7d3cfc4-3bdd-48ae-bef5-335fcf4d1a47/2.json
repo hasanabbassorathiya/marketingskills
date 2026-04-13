@@ -1,0 +1,8 @@
+{
+  "id": "2",
+  "subject": "Improve model management UI",
+  "description": "Implement cancellation for model downloads and improve UI state management in ModelsScreen.",
+  "status": "in_progress",
+  "blocks": [],
+  "blockedBy": []
+}
