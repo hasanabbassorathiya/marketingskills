@@ -1,0 +1,119 @@
+[
+  {
+    "id": "mem-MEMORY-location",
+    "key": "location",
+    "content": "- Project: `/Users/macbookm1pro/Desktop/atom_ai`\n- Edge Veda SDK: `/Users/macbookm1pro/Desktop/edge-veda`",
+    "summary": "Location",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Desktop-edge-veda/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112345
+  },
+  {
+    "id": "mem-MEMORY-architecture",
+    "key": "architecture",
+    "content": "- State management: flutter_riverpod\n- Routing: go_router with ShellRoute for bottom nav\n- Storage: sqflite (conversations/messages), shared_preferences (settings)\n- AI runtime: EdgeVeda + ChatSession from edge_veda package (v2.4.2)\n- Theme: Material 3, light/dark, Inter font via google_fonts",
+    "summary": "Architecture",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Desktop-edge-veda/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112345
+  },
+  {
+    "id": "mem-MEMORY-key-notes",
+    "key": "key-notes",
+    "content": "- `Scheduler` requires `telemetry:` parameter\n- `ModelSelector` is NOT exported from edge_veda — use ModelManager + ModelRegistry directly\n- share_plus API: `Share.share(text)` (not SharePlus.instance)\n- Edge Veda supports iOS (Metal GPU) and Android (CPU) since v2.5.0\n- TTS is iOS-only via native AVSpeechSynthesizer\n- Edge Veda requires `git submodule update --init --recursive` to pull `llama.cpp` etc. Otherwise, `init()` throws `ConfigurationException : Feature not implemented`.\n- To support c",
+    "summary": "Key Notes",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Desktop-edge-veda/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112345
+  },
+  {
+    "id": "mem-MEMORY-files-created--20-dart-files-",
+    "key": "files-created-20-dart-files-",
+    "content": "- lib/main.dart, lib/app.dart\n- lib/core/{theme, router, constants}/\n- lib/data/{local, models}/\n- lib/features/{chat, voice, vision, image_gen, documents, models, settings, onboarding, home}/\n- lib/services/{ai_runtime_service, model_service, settings_service}\n- roadmap.md, progress.md, edgecases.md",
+    "summary": "Files Created (20 Dart files)",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Desktop-edge-veda/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112345
+  },
+  {
+    "id": "mem-MEMORY-production---ux--mbp-m1-elite-",
+    "key": "production-ux-mbp-m1-elite-",
+    "content": "- **Style**: Production-Level High-Density Tech / Apple Luxury Aesthetic.\n- **Font**: Inter (Technical, clean, professional - Heading Massive 86px).\n- **Layout**: Expansive 1600px max-width with 80px horizontal side padding for high-res displays.\n- **Organization**: Expansive 120px-140px vertical section gaps for a professional retail rhythm.",
+    "summary": "Production & UX (MBP M1 Elite)",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Downloads-Razavi-Store-site/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112347
+  },
+  {
+    "id": "mem-MEMORY-content-authority-engine--20-p",
+    "key": "content-authority-engine-20-posts-",
+    "content": "- **Technical Insights (Blog)**: 20 SEO-optimized technical articles published.\n- **Archive**: ID 565 (https://razavitrading.com/blog) - Header upscaled to 86px with professional Author/Date grid visibility.\n- **Home Narrative**: 2-column Hero with product visuals, centered New Arrivals grid, and technical value sections.",
+    "summary": "Content Authority Engine (20 Posts)",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Downloads-Razavi-Store-site/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112347
+  },
+  {
+    "id": "mem-MEMORY-elite-site-map--active-hubs-",
+    "key": "elite-site-map-active-hubs-",
+    "content": "- **Home**: ID 26 (Refactored Hero + Quick Categories + New Arrivals + Technical Standards + AI Section + Discovery Mosaic + Verified Reviews + Instagram).\n- **Shop**: ID 338 (Definitive Technical Archive - 2 Column Sidebar Layout with professional filters).\n- **Insights**: ID 565 (High-Authority technical hub).\n- **Support**: Contact (66), FAQ (394), Tracking (396).\n- **Legal**: Privacy (417), Terms (419), Shipping (421).\n- **User Hub**: My Account (ID 59).",
+    "summary": "Elite Site Map (Active Hubs)",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Downloads-Razavi-Store-site/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112347
+  },
+  {
+    "id": "mem-MEMORY-automation---growth",
+    "key": "automation-growth",
+    "content": "- **Social Media**: TikTok, IG, and Facebook sync architected via Trigger.dev + Official Plugins.\n- **Lead Gen**: Exit-Intent Luxury Pop-up (ID 459) active.\n- **Security**: Luxury Content Protection script active (right-click protection).",
+    "summary": "Automation & Growth",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Downloads-Razavi-Store-site/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112347
+  },
+  {
+    "id": "mem-MEMORY-clean-pass---nuclear-logic",
+    "key": "clean-pass-nuclear-logic",
+    "content": "- **Nuclear CSS (6752279)**: Central control for all site-wide overrides. Forcefully removes old headers, sidebars, and theme footers even on default WooCommerce archives.\n- **Trash Status**: IDs 53, 648, 290, 298, 300, 310, 316 are identified for manual deletion in WP Admin.",
+    "summary": "Clean Pass & Nuclear Logic",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/macbookm1pro/.claude/projects/-Users-macbookm1pro-Downloads-Razavi-Store-site/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1776116112347
+  }
+]

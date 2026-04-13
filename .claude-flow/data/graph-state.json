@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "updatedAt": 1776116112349,
+  "nodeCount": 9,
+  "nodes": {
+    "mem-MEMORY-location": {
+      "id": "mem-MEMORY-location",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112345
+    },
+    "mem-MEMORY-architecture": {
+      "id": "mem-MEMORY-architecture",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112345
+    },
+    "mem-MEMORY-key-notes": {
+      "id": "mem-MEMORY-key-notes",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112345
+    },
+    "mem-MEMORY-files-created--20-dart-files-": {
+      "id": "mem-MEMORY-files-created--20-dart-files-",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112345
+    },
+    "mem-MEMORY-production---ux--mbp-m1-elite-": {
+      "id": "mem-MEMORY-production---ux--mbp-m1-elite-",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112347
+    },
+    "mem-MEMORY-content-authority-engine--20-p": {
+      "id": "mem-MEMORY-content-authority-engine--20-p",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112347
+    },
+    "mem-MEMORY-elite-site-map--active-hubs-": {
+      "id": "mem-MEMORY-elite-site-map--active-hubs-",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112347
+    },
+    "mem-MEMORY-automation---growth": {
+      "id": "mem-MEMORY-automation---growth",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112347
+    },
+    "mem-MEMORY-clean-pass---nuclear-logic": {
+      "id": "mem-MEMORY-clean-pass---nuclear-logic",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1776116112347
+    }
+  },
+  "edges": [
+    {
+      "sourceId": "mem-MEMORY-location",
+      "targetId": "mem-MEMORY-architecture",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-MEMORY-architecture",
+      "targetId": "mem-MEMORY-key-notes",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-MEMORY-key-notes",
+      "targetId": "mem-MEMORY-files-created--20-dart-files-",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-MEMORY-production---ux--mbp-m1-elite-",
+      "targetId": "mem-MEMORY-content-authority-engine--20-p",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-MEMORY-content-authority-engine--20-p",
+      "targetId": "mem-MEMORY-elite-site-map--active-hubs-",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-MEMORY-elite-site-map--active-hubs-",
+      "targetId": "mem-MEMORY-automation---growth",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-MEMORY-automation---growth",
+      "targetId": "mem-MEMORY-clean-pass---nuclear-logic",
+      "type": "temporal",
+      "weight": 0.5
+    }
+  ],
+  "pageRanks": {
+    "mem-MEMORY-location": 0.04778541301550965,
+    "mem-MEMORY-architecture": 0.08840305543207258,
+    "mem-MEMORY-key-notes": 0.12292807679413845,
+    "mem-MEMORY-files-created--20-dart-files-": 0.15227425023584606,
+    "mem-MEMORY-production---ux--mbp-m1-elite-": 0.04778541301550965,
+    "mem-MEMORY-content-authority-engine--20-p": 0.08840305543207258,
+    "mem-MEMORY-elite-site-map--active-hubs-": 0.12292807679413845,
+    "mem-MEMORY-automation---growth": 0.15227425023584606,
+    "mem-MEMORY-clean-pass---nuclear-logic": 0.17721840904486647
+  }
+}
